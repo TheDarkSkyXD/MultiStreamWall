@@ -8,7 +8,7 @@
     "@fontsource/noto-sans": "^5.1.1",
     "color": "^5.0.0",
     "jsondiffpatch": "^0.6.0",
-    "lodash-es": "^4.17.21",
+    "lodash-es": "^4.18.1",
     "luxon": "^3.5.0",
     "preact": "^10.25.3",
     "react-hotkeys-hook": "^4.6.1",
