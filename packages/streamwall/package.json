@@ -64,7 +64,7 @@
     "source-map-support": "^0.5.21",
     "streamwall-control-ui": "*",
     "streamwall-shared": "*",
-    "styled-components": "^6.1.13",
+    "styled-components": "^6.4.1",
     "svg-loaders-react": "^3.1.1",
     "tailwindcss": "^4.2.1",
     "update-electron-app": "^3.1.1",
